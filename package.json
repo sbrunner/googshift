@@ -15,7 +15,7 @@
   "author": "Guillaume Beraudo",
   "license": "MIT",
   "dependencies": {
-    "glob": "7.1.2",
+    "glob": "14.0.6",
     "jscodeshift": "^0.3.30",
     "path": "0.12.7"
   },
